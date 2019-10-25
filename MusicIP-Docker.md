@@ -3,6 +3,7 @@ The XML file required to run the MusicIP Docker under unRAID.
 
 This uses the Docker image created by ptoulouse and available here https://hub.docker.com/r/ptoulouse/musicip
 
+Please visit https://www.spicefly.com/ for further information
 
 ## Installation
 The my-MusicIP.xml file needs to be copied to
